@@ -2,18 +2,18 @@ import portrait from "../assets/portrait.jpg";
 
 const About = () => {
   return (
-    <section id="about" className="py-24 px-8 bg-[#F7F6F2]">
+    <section id="about" className="py-24 px-8 bg-white dark:bg-[#202124]">
       <div className="max-w-304 mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
-          <h2 className="text-5xl font-bold text-[#202124] mb-6">
+          <h2 className="text-5xl font-bold text-[#202124] dark:text-white mb-6">
             À propos de moi
           </h2>
-          <p className="text-xl text-[#383838] font-medium mb-10">
+          <p className="text-xl text-[#383838] dark:text-gray-300 font-medium mb-10">
             Un parcours construit au fil des expériences, une curiosité toujours
             présente et une nouvelle aventure professionnelle tournée vers le
-            <span className="text-[#B58A2A]"> développement web.</span>
+            <span className="text-[#D4A63D]"> développement web.</span>
           </p>
-          <div className="max-w-3xl space-y-6 text-[#383838] leading-relaxed text-justify">
+          <div className="max-w-3xl space-y-6 text-[#383838] dark:text-gray-300 leading-relaxed text-justify">
             <p>
               Mon parcours professionnel a commencé par des études en économie
               et gestion, suivies d'une première expérience dans la comptabilité
