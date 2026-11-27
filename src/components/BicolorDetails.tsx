@@ -7,8 +7,10 @@ import adminComments from "../assets/admin-comments.png";
 import adminLogin from "../assets/admin-login.png";
 import adminUsers from "../assets/admin-users.png";
 import { useEffect } from "react";
+import { useTranslation } from "react-i18next";
 
 function BicolorDetails() {
+  const { t } = useTranslation();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -18,13 +20,16 @@ function BicolorDetails() {
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Partie gauche : présentation */}
           <div>
-            <p className="text-yellow-600 font-semibold mb-4">PROJET WEB</p>
+            <p className="text-yellow-600 font-semibold mb-4">
+              {t("bicolor.projectType")}
+            </p>
 
-            <h1 className="text-5xl font-bold text-[#202124] dark:text-white mb-6">Bicolor</h1>
+            <h1 className="text-5xl font-bold text-[#202124] dark:text-white mb-6">
+              Bicolor
+            </h1>
 
             <p className="text-xl text-[#383838] dark:text-gray-300 leading-relaxed mb-8">
-              Un projet ludique autour de la reconnaissance des couleurs, qui
-              combine réflexion, observation et connaissances des couleurs.
+              {t("bicolor.description")}
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -55,13 +60,14 @@ function BicolorDetails() {
       <section className="bg-white dark:bg-[#202124] py-20 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
-            <p className="text-yellow-600 font-semibold mb-3">LES JEUX</p>
+            <p className="text-yellow-600 font-semibold mb-3">
+              {t("bicolor.gamesLabel")}
+            </p>
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Quatre défis autour des couleurs
+              {t("bicolor.gamesTitle")}
             </h2>
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Observation, logique et rapidité : testez vos connaissances à
-              travers quatre jeux complémentaires.
+              {t("bicolor.gamesDescription")}
             </p>
           </div>
 
@@ -77,8 +83,7 @@ function BicolorDetails() {
                 className="w-full h-64 object-contain rounded-xl mb-5"
               />
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed">
-                Une couleur apparaît à l'écran. Retrouvez son code hexadécimal
-                parmi quatre propositions.
+                {t("bicolor.guessColorDescription")}
               </p>
             </div>
 
@@ -93,8 +98,7 @@ function BicolorDetails() {
                 className="w-full h-64 object-contain rounded-xl mb-5"
               />
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed">
-                Classez des carrés d'une même teinte, déclinée en plusieurs
-                nuances, de la plus claire à la plus foncée.
+                {t("bicolor.classifyColorDescription")}
               </p>
             </div>
 
@@ -109,8 +113,7 @@ function BicolorDetails() {
                 className="w-full h-64 object-contain rounded-xl mb-5"
               />
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed">
-                Un nom de couleur apparaît, par exemple « chartreuse ».
-                Retrouvez la couleur correspondante parmi quatre choix.
+                {t("bicolor.guessHexaColorDescription")}
               </p>
             </div>
 
@@ -125,16 +128,13 @@ function BicolorDetails() {
                 className="w-full h-64 object-contain rounded-xl mb-5"
               />
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed">
-                Reprenez le principe de Guess the Color, mais cette fois
-                contre-la-montre ! Plus vous répondez vite et correctement, plus
-                vous gagnez de points. Le chronomètre s'accélère à chaque
-                manche.
+                {t("bicolor.speedColorDescription")}
               </p>
             </div>
           </div>
 
           <p className="text-center text-sm text-gray-500 dark:text-gray-400 mt-10">
-            Les scores sont enregistrés à l'issue de 10 manches.
+            {t("bicolor.scoresNote")}
           </p>
         </div>
       </section>
@@ -143,50 +143,47 @@ function BicolorDetails() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-yellow-600 font-semibold mb-3">
-              FONCTIONNALITÉS
+              {t("bicolor.featuresLabel")}
             </p>
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Bien plus qu'un jeu de couleurs
+              {t("bicolor.featuresTitle")}
             </h2>
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Une plateforme qui permet aux joueurs de créer leur compte, de
-              relever des défis et de suivre leurs résultats.
+              {t("bicolor.featuresDescription")}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm">
               <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-5">
-                Espace joueur
+                {t("bicolor.playerArea")}
               </h3>
 
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Chaque joueur dispose de son propre compte pour accéder à la
-                plateforme et profiter des différents défis.
+                {t("bicolor.playerDescription")}
               </p>
 
               <ul className="space-y-3 text-[#383838] dark:text-gray-300">
-                <li>• Création de compte et connexion</li>
-                <li>• Accès aux quatre jeux</li>
-                <li>• Consultation des scores</li>
-                <li>• Gestion du profil personnel</li>
+                <li>• {t("bicolor.accountCreation")}</li>
+                <li>• {t("bicolor.gamesAccess")}</li>
+                <li>• {t("bicolor.scoreViewing")} </li>
+                <li>• {t("bicolor.profileManagement")} </li>
               </ul>
             </div>
 
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm">
               <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-5">
-                Espace administrateur
+                {t("bicolor.adminArea")}
               </h3>
 
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Un espace dédié à l'administration de la plateforme, permettant
-                de gérer les utilisateurs et les jeux.
+                {t("bicolor.adminDescription")}
               </p>
 
               <ul className="space-y-3 text-[#383838] dark:text-gray-300">
-                <li>• Gestion des utilisateurs</li>
-                <li>• Création et modification des comptes</li>
-                <li>• Suppression des utilisateurs</li>
-                <li>• Gestion de la liste des jeux</li>
+                <li>• {t("bicolor.userManagement")} </li>
+                <li>• {t("bicolor.accountCreationModification")} </li>
+                <li>• {t("bicolor.userDeletion")} </li>
+                <li>• {t("bicolor.gamesListManagement")} </li>
               </ul>
             </div>
           </div>
@@ -196,15 +193,16 @@ function BicolorDetails() {
       <section className="bg-[#F7F6F2] dark:bg-[#202124] py-20 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
-            <p className="text-yellow-600 font-semibold mb-3">ADMINISTRATION</p>
+            <p className="text-yellow-600 font-semibold mb-3">
+              {t("bicolor.administrationLabel")}
+            </p>
 
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Back-office et gestion des utilisateurs
+              {t("bicolor.administrationTitle")}
             </h2>
 
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Une interface dédiée à l'administration de la plateforme et à la
-              gestion des comptes utilisateurs.
+              {t("bicolor.administrationDescription")}
             </p>
           </div>
 
@@ -212,19 +210,18 @@ function BicolorDetails() {
             {/* Carte de gauche : Gestion des utilisateurs */}
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm">
               <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-4">
-                Gestion des utilisateurs
+                {t("bicolor.administrationUserManagementTitle")}
               </h3>
 
               <p className="text-[#383838] dark:text-gray-300  leading-relaxed mb-5">
-                L'administrateur dispose de plusieurs actions pour gérer les
-                comptes :
+                {t("bicolor.administrationUserManagementDescription")}
               </p>
 
               <ul className="space-y-3 text-[#383838] dark:text-gray-300 mb-6">
-                <li>• Voir les informations d'un utilisateur</li>
-                <li>• Modifier un compte</li>
-                <li>• Supprimer un utilisateur</li>
-                <li>• Ajouter un nouvel utilisateur</li>
+                <li>{t("bicolor.administrationUserView")}</li>
+                <li>{t("bicolor.administrationUserEdit")}</li>
+                <li>{t("bicolor.administrationUserDelete")}</li>
+                <li>{t("bicolor.administrationUserAdd")}</li>
               </ul>
 
               <img
@@ -238,12 +235,11 @@ function BicolorDetails() {
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm flex flex-col gap-6">
               <div>
                 <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-4">
-                  Authentification administrateur
+                {t("bicolor.administrationAuthTitle")}
                 </h3>
 
                 <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-4">
-                  Accès sécurisé à l'espace d'administration grâce à un système
-                  d'identification par identifiant et mot de passe.
+                {t("bicolor.administrationAuthDescription")}
                 </p>
                 <img
                   src={adminLogin}
@@ -254,7 +250,7 @@ function BicolorDetails() {
 
               <div>
                 <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-4">
-                  Gestion des commentaires
+                {t("bicolor.administrationCommentsTitle")}
                 </h3>
 
                 <img
@@ -272,14 +268,13 @@ function BicolorDetails() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-yellow-600 font-semibold mb-3">
-              STACK TECHNIQUE
+            {t("bicolor.stackLabel")}
             </p>
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Technologies utilisées
+            {t("bicolor.stackTitle")}
             </h2>
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Les technologies et outils utilisés pour concevoir et développer
-              la plateforme Bicolor.
+            {t("bicolor.stackDescription")}
             </p>
           </div>
 
@@ -326,54 +321,50 @@ function BicolorDetails() {
       <section className="bg-[#F7F6F2] dark:bg-[#202124] py-20 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
-            <p className="text-yellow-600 font-semibold mb-3">MON EXPÉRIENCE</p>
+            <p className="text-yellow-600 font-semibold mb-3">
+            {t("bicolor.experienceLabel")}
+              </p>
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Mon rôle et mes contributions
+            {t("bicolor.experienceTitle")}
             </h2>
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Un projet réalisé en équipe, puis enrichi par un travail personnel
-              en autonomie.
+            {t("bicolor.experienceDescription")}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm">
               <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-5">
-                Développement en équipe
+              {t("bicolor.teamDevelopment")}
               </h3>
 
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Dans le cadre de ma formation, j'ai participé au développement
-                de Bicolor au sein d'une équipe. Mon rôle principal était le
-                développement frontend, avec une collaboration régulière avec
-                l'équipe backend.
+              {t("bicolor.teamDescription")}
               </p>
 
               <ul className="space-y-3 text-[#383838] dark:text-gray-300">
-                <li>• Développement de l'interface utilisateur</li>
-                <li>• Intégration des différentes pages et fonctionnalités</li>
-                <li>• Collaboration avec l'équipe backend</li>
+                <li>• {t("bicolor.teamTask1")} </li>
+                <li>• {t("bicolor.teamTask2")} </li>
+                <li>• {t("bicolor.teamTask3")} </li>
                 <li>
-                  • Participation aux échanges et à l'organisation du projet
+                  • {t("bicolor.teamTask4")}
                 </li>
               </ul>
             </div>
             <div className="bg-white dark:bg-[#383838] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#555555] shadow-sm">
               <h3 className="text-2xl font-bold text-[#202124] dark:text-white mb-5">
-                Évolution personnelle
+              {t("bicolor.personalDevelopment")}
               </h3>
 
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Après ma formation, j'ai décidé de reprendre le projet Bicolor
-                afin de poursuivre mon apprentissage en autonomie. J'ai ainsi
-                conçu et développé un quatrième jeu : Speed Color.
+              {t("bicolor.personalDescription")}
               </p>
 
               <ul className="space-y-3 text-[#383838] dark:text-gray-300">
-                <li>• Conception des règles et du fonctionnement du jeu</li>
-                <li>• Développement de l'interface frontend</li>
-                <li>• Développement de la logique backend</li>
-                <li>• Gestion du chronomètre et du système de points</li>
-                <li>• Intégration du jeu dans la plateforme existante</li>
+                <li>• {t("bicolor.personalTask1")} </li>
+                <li>• {t("bicolor.personalTask2")} </li>
+                <li>• 	{t("bicolor.personalTask3")} </li>
+                <li>• {t("bicolor.personalTask4")} </li>
+                <li>• 	{t("bicolor.personalTask5")} </li>
               </ul>
             </div>
           </div>
@@ -383,13 +374,14 @@ function BicolorDetails() {
       <section className="bg-white dark:bg-[#292929] py-20 px-8">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-14">
-            <p className="text-yellow-600 font-semibold mb-3">GITHUB</p>
+            <p className="text-yellow-600 font-semibold mb-3">
+            {t("bicolor.githubLabel")}
+              </p>
             <h2 className="text-4xl font-bold text-[#202124] dark:text-white mb-4">
-              Découvrir le code source
+            {t("bicolor.githubTitle")}
             </h2>
             <p className="text-[#383838] dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Consultez les dépôts GitHub du projet Bicolor, organisés en deux
-              parties distinctes.
+            {t("bicolor.githubDescription")}
             </p>
           </div>
 
@@ -399,8 +391,7 @@ function BicolorDetails() {
                 Frontend
               </h3>
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Retrouvez le code source de l'interface utilisateur développée
-                avec React et TypeScript.
+              {t("bicolor.githubFrontendDescription")}
               </p>
               <a
                 href="https://github.com/Mohamed-Elhamidi/Pro-Project-Oclock-Bicolor-Front"
@@ -408,7 +399,7 @@ function BicolorDetails() {
                 rel="noopener noreferrer"
                 className="inline-block bg-[#E9B949] dark:bg-[#F7F2E8] text-[#202124] px-6 py-3 rounded-xl font-semibold hover:bg-yellow-500 transition-colors"
               >
-                Voir le dépôt GitHub
+                {t("bicolor.githubButton")}
               </a>
             </div>
 
@@ -417,8 +408,7 @@ function BicolorDetails() {
                 Backend
               </h3>
               <p className="text-[#383838] dark:text-gray-300 leading-relaxed mb-6">
-                Retrouvez le code source de la partie serveur développée avec
-                PHP et Symfony.
+              {t("bicolor.githubBackendDescription")}
               </p>
               <a
                 href="https://github.com/Mohamed-Elhamidi/Pro-Project-Oclock-Bicolor-Back"
@@ -426,7 +416,7 @@ function BicolorDetails() {
                 rel="noopener noreferrer"
                 className="inline-block bg-[#E9B949] dark:bg-[#F7F2E8] text-[#202124] px-6 py-3 rounded-xl font-semibold hover:bg-yellow-500 transition-colors"
               >
-                Voir le dépôt GitHub
+                	{t("bicolor.githubButton")}
               </a>
             </div>
           </div>

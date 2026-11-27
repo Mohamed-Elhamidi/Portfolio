@@ -23,23 +23,27 @@ import {
   Image,
   Video,
 } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const Skills = () => {
+  const { t } = useTranslation();
   return (
     <section id="skills" className="scroll-mt-18 pt-8 pb-16 px-8 bg-white dark:bg-[#202124]">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-5xl font-bold text-[#202124] dark:text-white mb-4">
-          Mes compétences
+        {t("skills.title")}
         </h2>
 
         <p className="text-[#383838] dark:text-gray-300 mb-12">
-          Les technologies et outils que j'ai appris à utiliser.
+        {t("skills.description")}
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Frontend */}
           <div className="bg-[#F7F6F2] dark:bg-[#292929] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#444444] shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-            <h3 className="text-xl font-bold mb-6 text-[#202124] dark:text-white">Frontend</h3>
+            <h3 className="text-xl font-bold mb-6 text-[#202124] dark:text-white">
+            {t("skills.frontend")}
+              </h3>
             <ul className="grid grid-cols-2 gap-3">
               <li className="flex items-center gap-4 bg-white dark:bg-[#383838] p-3 rounded-xl border border-[#EAE7DF] dark:border-[#555555] hover:border-[#E9B949] transition-colors duration-300 font-medium text-[#202124] dark:text-white">
                 <FaHtml5 className="text-6xl text-orange-600" />
@@ -76,7 +80,9 @@ const Skills = () => {
           {/* Backend & outils */}
           <div className="bg-[#F7F6F2] dark:bg-[#292929] p-8 rounded-2xl border border-[#EAE7DF] dark:border-[#444444] shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
             {/* Backend */}
-            <h3 className="text-xl font-bold mb-6 text-[#202124] dark:text-white">Backend</h3>
+            <h3 className="text-xl font-bold mb-6 text-[#202124] dark:text-white">
+            {t("skills.backend")}
+              </h3>
 
             <ul className="grid grid-cols-2 gap-3 mb-8">
               <li className="flex items-center gap-4 bg-white dark:bg-[#383838] p-3 rounded-xl border border-[#EAE7DF] dark:border-[#555555] hover:border-[#E9B949] transition-colors duration-300 font-medium text-[#202124] dark:text-white">
@@ -101,7 +107,7 @@ const Skills = () => {
 
             {/* Outils */}
             <h3 className="text-xl font-bold mb-6 text-[#202124] dark:text-white">
-              Outils & environnement
+            {t("skills.tools")}
             </h3>
 
             <ul className="grid grid-cols-2 gap-3">
@@ -119,59 +125,59 @@ const Skills = () => {
           {/* Qualités personnelles */}
           <div className="bg-[#F7F6F2] dark:bg-[#292929] p-6 rounded-2xl border border-[#EAE7DF] dark:border-[#444444] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
             <h3 className="text-xl font-bold mb-2 text-[#202124] dark:text-white">
-              Qualités personnelles
+            {t("skills.personalQualities")}
             </h3>
 
             <p className="text-sm text-[#666666] dark:text-gray-300 mb-6">
-              Des qualités humaines au service de mon travail.
+            {t("skills.personalQualitiesDescription")}
             </p>
 
             <ul className="grid grid-cols-2 gap-4">
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <Lightbulb className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Curiosité
+                {t("skills.curiosity")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <Users className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Esprit d'équipe
+                {t("skills.teamwork")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <RefreshCw className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Adaptabilité
+                {t("skills.adaptability")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <Target className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Persévérance
+                {t("skills.perseverance")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <Zap className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Proactivité
+                {t("skills.proactivity")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <ShieldCheck className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Rigueur
+                {t("skills.rigor")}
               </li>
             </ul>
           </div>
           {/* Compétences transverses */}
           <div className="bg-[#F7F6F2] dark:bg-[#292929] p-6 rounded-2xl border border-[#EAE7DF] dark:border-[#444444] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
             <h3 className="text-xl font-bold mb-2 text-[#202124] dark:text-white">
-              Compétences transverses
+            {t("skills.softSkills")}
             </h3>
 
             <p className="text-sm text-[#666666] dark:text-gray-300 mb-6">
-              Des expériences variées qui enrichissent mon parcours.
+            {t("skills.softSkillsDescription")}
             </p>
 
             <ul className="grid grid-cols-2 gap-4">
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <ClipboardCheck className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Contrôle qualité
+                {t("skills.qualityControl")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
@@ -181,7 +187,7 @@ const Skills = () => {
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <ShoppingBag className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Amazon Merch & KDP
+                {t("skills.amazon")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
@@ -191,12 +197,12 @@ const Skills = () => {
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <Video className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Montage vidéo
+                {t("skills.videoEditing")}
               </li>
 
               <li className="flex items-center gap-2 group text-[#202124] dark:text-white">
                 <FaYoutube className="text-[#B58A2A] size-5 transition-transform duration-300 group-hover:-translate-y-1" />
-                Création YouTube
+                {t("skills.youtubeCreation")}
               </li>
             </ul>
           </div>

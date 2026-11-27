@@ -1,6 +1,9 @@
 import { Sun } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
+import { useTranslation } from "react-i18next";
+import i18n from "../i18n";
+import LogoME from "../assets/logo-me.png";
 
 type NavbarProps = {
   darkMode: boolean;
@@ -8,6 +11,7 @@ type NavbarProps = {
 };
 
 const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
+  const { t } = useTranslation();
   console.log("Dark mode :", darkMode);
   const location = useLocation();
   const navigate = useNavigate();
@@ -30,44 +34,72 @@ const Navbar = ({ darkMode, setDarkMode }: NavbarProps) => {
     }
   }, [location.pathname, location.hash]);
   return (
-    <nav className="sticky top-0 z-50 flex items-center justify-between px-8 py-5 bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-sm">
+    <nav className="sticky top-0 z-50 flex items-center justify-between px-8 py-4 bg-white dark:bg-gray-900 text-gray-900 dark:text-white shadow-sm">
       <button
-        onClick={() => handleSectionClick("home")}
-        className="text-2xl text-yellow-500"
-      >
-        Mon Portfolio.
-      </button>
+  onClick={() => handleSectionClick("home")}
+  className="flex items-center"
+>
+  <img
+    src={LogoME}
+    alt="Logo ME"
+    className="w-10 h-10 object-contain scale-200"
+  />
+</button>
       <ul className="flex items-center gap-8">
         <li>
-          <button onClick={() => handleSectionClick("home")}>Accueil</button>
+          <button onClick={() => handleSectionClick("home")}>
+            {t("navbar.home")}
+          </button>
         </li>
 
         <li>
           <button onClick={() => handleSectionClick("skills")}>
-            Compétences
+          {t("navbar.skills")}
           </button>
         </li>
 
         <li>
           <button onClick={() => handleSectionClick("projects")}>
-            Projets
+          {t("navbar.projects")}
           </button>
         </li>
 
         <li>
-          <button onClick={() => handleSectionClick("about")}>À propos</button>
+          <button onClick={() => handleSectionClick("about")}>
+          {t("navbar.about")}
+            </button>
         </li>
         <li>
-          <button onClick={() => handleSectionClick("contact")}>Contact</button>
+          <button onClick={() => handleSectionClick("contact")}>
+          {t("navbar.contact")}
+            </button>
         </li>
       </ul>
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-2">
-          <button className="font-semibold text-yellow-500">FR</button>
+          <button
+            onClick={() => i18n.changeLanguage("fr")}
+            className={`${
+              i18n.language === "fr"
+                ? "font-semibold text-yellow-500"
+                : "text-gray-500 hover:text-yellow-500"
+            }`}
+          >
+            FR
+          </button>
 
           <span className="text-gray-400">|</span>
 
-          <button className="text-gray-500 hover:text-yellow-500">EN</button>
+          <button
+            onClick={() => i18n.changeLanguage("en")}
+            className={`${
+              i18n.language === "en"
+                ? "font-semibold text-yellow-500"
+                : "text-gray-500 hover:text-yellow-500"
+            }`}
+          >
+            EN
+          </button>
         </div>
 
         <button

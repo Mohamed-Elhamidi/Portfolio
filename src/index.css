@@ -1,3 +1,26 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Personnalisation de la scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #F7F2E8;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #D99B27;
+    border-radius: 999px;
+    border: 2px solid #F7F2E8;
+  }
+  
+  .dark ::-webkit-scrollbar-track {
+    background: #202124;
+  }
+  
+  .dark ::-webkit-scrollbar-thumb {
+    background: #D99B27;
+    border: 2px solid #202124;
+  }

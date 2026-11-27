@@ -1,0 +1,146 @@
+{
+  "navbar": {
+    "home": "Home",
+    "skills": "Skills",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "title": "Web Developer",
+    "description": "With a professional qualification in Web and Mobile Web Development, I design and develop modern web applications.",
+    "projectsButton": "Explore my projects",
+    "contactButton": "Let's talk"
+  },
+
+  "skills": {
+    "title": "My Skills",
+    "description": "The technologies and tools I have learned to use.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Environment",
+    "personalQualities": "Personal Qualities",
+    "personalQualitiesDescription": "Human qualities that contribute to my work.",
+    "curiosity": "Curiosity",
+    "teamwork": "Teamwork",
+    "adaptability": "Adaptability",
+    "perseverance": "Perseverance",
+    "proactivity": "Proactiveness",
+    "rigor": "Attention to Detail",
+    "softSkills": "Transferable Skills",
+    "softSkillsDescription": "A range of experiences that enrich my professional background.",
+    "qualityControl": "Quality Control",
+    "amazon": "Amazon Merch & KDP",
+    "videoEditing": "Video Editing",
+    "youtubeCreation": "YouTube Content Creation"
+  },
+
+  "projects": {
+    "title": "My Projects",
+    "description": "Discover some projects I have completed throughout my journey and learning experience.",
+    "bicolorDescription": "A fun web application featuring color recognition and classification games.",
+    "viewProject": "View Project"
+  },
+
+  "about": {
+    "title": "About Me",
+    "intro": "A journey shaped by experience, a curiosity that never fades, and a new professional adventure focused on",
+    "introHighlight": "web development.",
+    "paragraph1": "My professional journey began with studies in economics and management, followed by my first experience in accounting and invoicing. However, computer science has always held a special place among my interests.",
+    "paragraph2": "Back in the days of Pentium II and IV processors, I was already interested in computer maintenance: installing operating systems, formatting PCs, installing Windows, and replacing hardware components. Web development was not yet on my radar, but I was already drawn to the world of IT.",
+    "paragraph3": "I then spent 15 years working in industrial quality control in the metallurgy sector. This experience helped me develop attention to detail, precision, analytical skills, and respect for procedures. I also worked with production and quality management tools, including manufacturing management software (ERP) and Excel.",
+    "paragraph4": "However, my desire to enter the world of IT never left me. An opportunity for a career change eventually allowed me to take the leap and pursue training in Web and Mobile Web Development (DWWM).",
+    "paragraph5": "Today, I look to the future with the desire to keep learning and take on new challenges. If my background and profile have caught your attention, please feel free to contact me."
+  },
+
+  "contact": {
+    "title": "Get in Touch",
+    "description": "Do you have a project or want to learn more about my background? I'd be happy to hear from you."
+  },
+  "footer": {
+    "copyright": "All rights reserved"
+  },
+  "bicolor": {
+    "projectType": "WEB PROJECT",
+    "description": "A fun project focused on color recognition, combining reasoning, observation, and color knowledge.",
+    "gamesLabel": "THE GAMES",
+    "gamesTitle": "Four Color Challenges",
+    "gamesDescription": "Observation, logic, and speed: test your knowledge through four complementary games.",
+    "guessColorTitle": "Guess the Color",
+    "guessColorDescription": "A color appears on the screen. Find its hexadecimal code among four options.",
+
+    "classifyColorTitle": "Classify Color",
+    "classifyColorDescription": "Sort squares of the same hue, displayed in different shades, from lightest to darkest.",
+
+    "guessHexaColorTitle": "Guess the Hexa Color",
+    "guessHexaColorDescription": "A color name appears, such as “chartreuse”. Find the matching color among four options.",
+
+    "speedColorTitle": "Speed Color",
+    "speedColorDescription": "Play Guess the Color against the clock! The faster and more accurately you answer, the more points you earn. The timer speeds up with each round.",
+
+    "scoresNote": "Scores are recorded after 10 rounds.",
+    "featuresLabel": "FEATURES",
+    "featuresTitle": "More Than Just a Color Game",
+    "featuresDescription": "A platform that allows players to create an account, take on challenges, and track their results.",
+
+    "playerArea": "Player Area",
+    "playerDescription": "Each player has their own account to access the platform and enjoy the different challenges.",
+    "accountCreation": "Account creation and login",
+    "gamesAccess": "Access to all four games",
+    "scoreViewing": "View scores",
+    "profileManagement": "Personal profile management",
+
+    "adminArea": "Administrator Area",
+    "adminDescription": "A dedicated platform administration area for managing users and games.",
+    "userManagement": "User management",
+    "accountCreationModification": "Account creation and modification",
+    "userDeletion": "User deletion",
+    "gamesListManagement": "Game list management",
+
+    "administrationLabel": "ADMINISTRATION",
+    "administrationTitle": "Back Office and User Management",
+    "administrationDescription": "An interface dedicated to platform administration and user account management.",
+    "administrationUserManagementTitle": "User Management",
+    "administrationUserManagementDescription": "Manage the platform's user accounts.",
+    "administrationUserView": "View users",
+    "administrationUserEdit": "Edit user information",
+    "administrationUserDelete": "Delete a user",
+    "administrationUserAdd": "Add a new user",
+    "administrationAuthTitle": "Administrator Authentication",
+    "administrationAuthDescription": "A secure system allowing administrators to access the back office.",
+    "administrationCommentsTitle": "Comment Management",
+
+    "stackLabel": "TECH STACK",
+    "stackTitle": "Technologies Used",
+    "stackDescription": "The technologies and tools used to design and develop the Bicolor platform.",
+
+    "experienceLabel": "MY EXPERIENCE",
+    "experienceTitle": "My Role and Contributions",
+    "experienceDescription": "A project developed as part of a team and later enhanced through independent work.",
+    "teamDevelopment": "Team Development",
+    "teamDescription": "As part of my training, I contributed to the development of Bicolor within a team. My main role was frontend development, with regular collaboration with the backend team.",
+    "teamTask1": "User interface development",
+    "teamTask2": "Integration of different pages and features",
+    "teamTask3": "Collaboration with the backend team",
+    "teamTask4": "Participation in project discussions and organization",
+    "personalDevelopment": "Personal Development",
+    "personalDescription": "After completing my training, I decided to resume working on the Bicolor project to continue learning independently. I designed and developed a fourth game: Speed Color.",
+    "personalTask1": "Design of the game's rules and mechanics",
+    "personalTask2": "Frontend interface development",
+    "personalTask3": "Backend logic development",
+    "personalTask4": "Timer and scoring system implementation",
+    "personalTask5": "Integration of the game into the existing platform",
+
+    "githubLabel": "GITHUB",
+    "githubTitle": "Explore the Source Code",
+    "githubDescription": "Explore the Bicolor project's GitHub repositories, organized into two separate parts.",
+    "githubFrontendDescription": "Find the source code for the user interface developed with React and TypeScript.",
+    "githubBackendDescription": "Find the source code for the server-side application developed with PHP and Symfony.",
+    "githubButton": "View GitHub Repository"
+
+
+  }
+
+
+}

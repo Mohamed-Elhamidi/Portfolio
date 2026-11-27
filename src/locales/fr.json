@@ -1,0 +1,148 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact"
+
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "title": "Développeur web",
+    "description": "Titulaire du titre professionnel Développeur Web et Web Mobile, je conçois et développe des applications web modernes.",
+    "projectsButton": "Découvrir mes projets",
+    "contactButton": "Discutons ensemble"
+  },
+
+  "skills": {
+    "title": "Mes compétences",
+    "description": "Les technologies et outils que j'ai appris à utiliser.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Outils & environnement",
+    "personalQualities": "Qualités personnelles",
+    "personalQualitiesDescription": "Des qualités humaines au service de mon travail.",
+    "curiosity": "Curiosité",
+    "teamwork": "Esprit d'équipe",
+    "adaptability": "Adaptabilité",
+    "perseverance": "Persévérance",
+    "proactivity": "Proactivité",
+    "rigor": "Rigueur",
+    "softSkills": "Compétences transverses",
+    "softSkillsDescription": "Des expériences variées qui enrichissent mon parcours.",
+    "qualityControl": "Contrôle qualité",
+    "amazon": "Amazon Merch & KDP",
+    "videoEditing": "Montage vidéo",
+    "youtubeCreation": "Création YouTube"
+  },
+
+  "projects": {
+    "title": "Mes projets",
+    "description": "Découvrez quelques projets réalisés au cours de mon parcours et de mon apprentissage.",
+    "bicolorDescription": "Une application web ludique autour des jeux de reconnaissance et de classification des couleurs.",
+    "viewProject": "Voir le projet"
+  },
+
+  "about": {
+    "title": "À propos de moi",
+    "intro": "Un parcours construit au fil des expériences, une curiosité toujours présente et une nouvelle aventure professionnelle tournée vers le",
+    "introHighlight": "développement web.",
+    "paragraph1": "Mon parcours professionnel a commencé par des études en économie et gestion, suivies d'une première expérience dans la comptabilité et la facturation. Mais l'informatique a toujours occupé une place particulière dans mes centres d'intérêt.",
+    "paragraph2": "À l'époque des Pentium II et IV, je m'intéressais déjà à la maintenance informatique : installation de systèmes d'exploitation, formatage de PC, installation de Windows et remplacement de composants matériels. Le développement web n'était pas encore dans mon horizon, mais l'univers informatique m'attirait déjà.",
+    "paragraph3": "J'ai ensuite passé 15 années dans le contrôle qualité industriel, dans le secteur de la métallurgie. Une expérience qui m'a permis de développer rigueur, précision, sens de l'analyse et respect des procédures. J'ai également travaillé avec des outils informatiques de suivi de production et de qualité, notamment un logiciel de GPAO et Excel.",
+    "paragraph4": "L'envie de rejoindre le monde de l'informatique ne m'a cependant jamais quitté. Une opportunité de reconversion professionnelle m'a finalement permis de franchir le pas et de suivre une formation de Développeur Web et Web Mobile (DWWM).",
+    "paragraph5": "Aujourd'hui, je regarde vers l'avenir avec l'envie de continuer à apprendre et de relever de nouveaux défis. Si mon parcours et mon profil ont retenu votre attention, n'hésitez pas à me contacter."
+  },
+
+  "contact": {
+    "title": "Me contacter",
+    "description": "Vous avez un projet ou souhaitez en savoir plus sur mon parcours ? Je serai ravi d'échanger avec vous."
+  },
+  "footer": {
+    "copyright": "Tous droits réservés"
+  },
+  "bicolor": {
+    "projectType": "PROJET WEB",
+    "description": "Un projet ludique autour de la reconnaissance des couleurs, qui combine réflexion, observation et connaissances des couleurs.",
+    "gamesLabel": "LES JEUX",
+    "gamesTitle": "Quatre défis autour des couleurs",
+    "gamesDescription": "Observation, logique et rapidité : testez vos connaissances à travers quatre jeux complémentaires.",
+    "guessColorTitle": "Guess the Color",
+    "guessColorDescription": "Une couleur apparaît à l'écran. Retrouvez son code hexadécimal parmi quatre propositions.",
+
+    "classifyColorTitle": "Classify Color",
+    "classifyColorDescription": "Classez des carrés d'une même teinte, déclinée en plusieurs nuances, de la plus claire à la plus foncée.",
+
+    "guessHexaColorTitle": "Guess the Hexa Color",
+    "guessHexaColorDescription": "Un nom de couleur apparaît, par exemple « chartreuse ». Retrouvez la couleur correspondante parmi quatre choix.",
+
+    "speedColorTitle": "Speed Color",
+    "speedColorDescription": "Reprenez le principe de Guess the Color, mais cette fois contre-la-montre ! Plus vous répondez vite et correctement, plus vous gagnez de points. Le chronomètre s'accélère à chaque manche.",
+
+    "scoresNote": "Les scores sont enregistrés à l'issue de 10 manches.",
+    "featuresLabel": "FONCTIONNALITÉS",
+    "featuresTitle": "Bien plus qu'un jeu de couleurs",
+    "featuresDescription": "Une plateforme qui permet aux joueurs de créer leur compte, de relever des défis et de suivre leurs résultats.",
+
+    "playerArea": "Espace joueur",
+    "playerDescription": "Chaque joueur dispose de son propre compte pour accéder à la plateforme et profiter des différents défis.",
+    "accountCreation": "Création de compte et connexion",
+    "gamesAccess": "Accès aux quatre jeux",
+    "scoreViewing": "Consultation des scores",
+    "profileManagement": "Gestion du profil personnel",
+
+    "adminArea": "Espace administrateur",
+    "adminDescription": "Un espace dédié à l'administration de la plateforme, permettant de gérer les utilisateurs et les jeux.",
+    "userManagement": "Gestion des utilisateurs",
+    "accountCreationModification": "Création et modification des comptes",
+    "userDeletion": "Suppression des utilisateurs",
+    "gamesListManagement": "Gestion de la liste des jeux",
+
+    "administrationLabel": "ADMINISTRATION",
+    "administrationTitle": "Back-office et gestion des utilisateurs",
+    "administrationDescription": "Une interface dédiée à l'administration de la plateforme et à la gestion des comptes utilisateurs.",
+    "administrationUserManagementTitle": "Gestion des utilisateurs",
+    "administrationUserManagementDescription": "Gérez les comptes des utilisateurs de la plateforme.",
+    "administrationUserView": "Consulter les utilisateurs",
+    "administrationUserEdit": "Modifier les informations d'un utilisateur",
+    "administrationUserDelete": "Supprimer un utilisateur",
+    "administrationUserAdd": "Ajouter un nouvel utilisateur",
+    "administrationAuthTitle": "Authentification administrateur",
+    "administrationAuthDescription": "Un système sécurisé permettant aux administrateurs d'accéder au back-office.",
+    "administrationCommentsTitle": "Gestion des commentaires",
+
+"stackLabel": "STACK TECHNIQUE",
+"stackTitle": "Technologies utilisées",
+"stackDescription": "Les technologies et outils utilisés pour concevoir et développer la plateforme Bicolor.",
+
+"experienceLabel": "MON EXPÉRIENCE",
+"experienceTitle": "Mon rôle et mes contributions",
+"experienceDescription": "Un projet réalisé en équipe, puis enrichi par un travail personnel en autonomie.",
+"teamDevelopment": "Développement en équipe",
+"teamDescription": "Dans le cadre de ma formation, j'ai participé au développement de Bicolor au sein d'une équipe. Mon rôle principal était le développement frontend, avec une collaboration régulière avec l'équipe backend.",
+"teamTask1": "Développement de l'interface utilisateur",
+"teamTask2": "Intégration des différentes pages et fonctionnalités",
+"teamTask3": "Collaboration avec l'équipe backend",
+"teamTask4": "Participation aux échanges et à l'organisation du projet",
+"personalDevelopment": "Évolution personnelle",
+"personalDescription": "Après ma formation, j'ai décidé de reprendre le projet Bicolor afin de poursuivre mon apprentissage en autonomie. J'ai ainsi conçu et développé un quatrième jeu : Speed Color.",
+"personalTask1": "Conception des règles et du fonctionnement du jeu",
+"personalTask2": "Développement de l'interface frontend",
+"personalTask3": "Développement de la logique backend",
+"personalTask4": "Gestion du chronomètre et du système de points",
+"personalTask5": "Intégration du jeu dans la plateforme existante",
+
+"githubLabel": "GITHUB",
+"githubTitle": "Découvrir le code source",
+"githubDescription": "Consultez les dépôts GitHub du projet Bicolor, organisés en deux parties distinctes.",
+"githubFrontendDescription": "Retrouvez le code source de l'interface utilisateur développée avec React et TypeScript.",
+"githubBackendDescription": "Retrouvez le code source de la partie serveur développée avec PHP et Symfony.",
+"githubButton": "Voir le dépôt GitHub"
+
+  }
+
+
+
+
+}

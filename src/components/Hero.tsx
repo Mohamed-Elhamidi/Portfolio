@@ -1,6 +1,9 @@
 import me from "../assets/me.jpg";
+import { useTranslation } from "react-i18next";
 
 const Hero = () => {
+  const { t } = useTranslation();
+
   return (
     <section
       id="home"
@@ -31,15 +34,16 @@ const Hero = () => {
       <div className="relative z-10 max-w-6xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* Partie gauche : présentation */}
         <div>
-          <p className="text-[#202124] dark:text-white font-semibold mb-4">Bonjour, je suis</p>
+          <p className="text-[#202124] dark:text-white font-semibold mb-4">
+          {t("hero.greeting")}
+          </p>
 
           <h1 className="text-5xl font-bold text-[#202124] dark:text-white mb-4">
-            Développeur web junior
+          {t("hero.title")}
           </h1>
 
           <p className="text-lg text-[#383838] dark:text-gray-200 max-w-xl mb-8">
-            Titulaire du titre professionnel Développeur Web et Web Mobile, je
-            conçois et développe des applications web modernes.
+          {t("hero.description")}
           </p>
 
           <div className="flex flex-wrap gap-4">
@@ -47,14 +51,14 @@ const Hero = () => {
               href="#projects"
               className="bg-[#202124] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#383838] hover:scale-105 transition-all duration-300 shadow-lg dark:bg-white dark:text-[#202124] dark:hover:bg-gray-200"
             >
-              Découvrir mes projets
+              {t("hero.projectsButton")}
             </a>
 
             <a
               href="#contact"
               className="border-2 border-[#202124] text-[#202124] px-6 py-3 rounded-lg font-semibold hover:bg-[#202124] hover:text-white hover:scale-105 transition-all duration-300 dark:border-white dark:text-white dark:hover:bg-white dark:hover:text-[#202124]"
             >
-              Discutons ensemble
+              {t("hero.contactButton")}
             </a>
           </div>
         </div>
