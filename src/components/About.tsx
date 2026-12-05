@@ -1,4 +1,4 @@
-import portrait from "../assets/portrait.jpg";
+import me1 from "../assets/me1.png";
 import { useTranslation } from "react-i18next";
 
 const About = () => {
@@ -35,7 +35,7 @@ const About = () => {
         </div>
         <div className="flex justify-center">
           <img
-            src={portrait}
+            src={me1}
             alt="Portrait de moi"
             className="w-full h-auto rounded-2xl shadow-lg"
           />

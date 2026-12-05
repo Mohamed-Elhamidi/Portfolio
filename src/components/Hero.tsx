@@ -1,4 +1,4 @@
-import me from "../assets/me.jpg";
+import me1 from "../assets/me1.png";
 import { useTranslation } from "react-i18next";
 
 const Hero = () => {
@@ -72,7 +72,7 @@ const Hero = () => {
             {/* Photo */}
             <div className="relative z-10 w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white/70 shadow-2xl">
               <img
-                src={me}
+                src={me1}
                 alt="Portrait"
                 className="w-full h-full object-cover"
               />
